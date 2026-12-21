@@ -1,0 +1,15 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+.anchor
+.DS_Store
+target
+**/*.rs.bk
+node_modules
+test-ledger
+.yarn
+.surfpool
+local/.keys.json
+local/.ledger/
+local/.pids/
+local/state.json
+local/.validator.log
+local/.price.log
